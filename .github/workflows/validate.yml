@@ -4,6 +4,7 @@ on:
   push:
     branches: ["**"]
   pull_request:
+  workflow_dispatch:
 
 jobs:
   validate:
@@ -16,9 +17,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Setup Neovim ${{ matrix.neovim }}
-        uses: MunifTanjim/setup-neovim@v1
+        uses: rhysd/action-setup-vim@v1
         with:
-          neovim-version: ${{ matrix.neovim }}
+          neovim: true
+          version: ${{ matrix.neovim }}
       - name: Run validator
         env:
           NEG_VALIDATE_STRICT: '1'
