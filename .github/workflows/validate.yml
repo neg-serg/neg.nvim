@@ -15,7 +15,7 @@ jobs:
         neovim: [ 'stable', 'v0.10.0', 'v0.9.5', 'v0.8.3' ]
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
       - name: Setup Neovim ${{ matrix.neovim }}
         uses: rhysd/action-setup-vim@v1
         with:
