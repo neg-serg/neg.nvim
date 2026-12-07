@@ -1,0 +1,4 @@
+# Rendered screenshots are release assets, not repository files. A branch would
+# not help: `git clone` fetches every branch, while release assets stay outside
+# the pack. scripts/shots/render.sh writes here before they are uploaded.
+docs/shots/

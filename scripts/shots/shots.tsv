@@ -1,0 +1,8 @@
+# name<TAB>file (relative to $SHOT_FILE_ROOT)<TAB>cursor line<TAB>kind
+lua	neg.nvim/lua/neg/commands.lua	640	code
+python	nix/kitty-font-zoom/font_zoom.py	160	code
+sh	nix/aurora/tools/android-env.sh	60	code
+zsh	nixos-config/modules/config/zsh/init.zsh	104	code
+c	config.h	75	code
+rust	nix/hyprscratch/src/event.rs	150	code
+picker	neg.nvim/lua/neg/commands.lua	40	picker
