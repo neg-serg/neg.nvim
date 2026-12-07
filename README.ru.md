@@ -7,6 +7,34 @@ https://www.vim.org/scripts/script.php?script_id=3815
 
 См. историю изменений в CHANGELOG.md и тематический обзор в RELEASE_NOTES.ru.md (English: RELEASE_NOTES.md).
 
+## Примеры (скриншоты)
+
+Снимки сделаны в настоящем Neovim 0.13 (nightly) с Tree‑sitter, шрифт Iosevka,
+разрешение 1920x1080. Это ассеты релиза [`shots`](https://github.com/neg-serg/neg.nvim/releases/tag/shots),
+так что в клоне скриншотов нет; собрать заново — `scripts/shots/render.sh`
+(headless Xvfb + kitty, на рабочем столе ничего не появляется).
+
+### Lua
+![neg.nvim на собственном Lua-коде](https://github.com/neg-serg/neg.nvim/releases/download/shots/lua.png)
+
+### Python
+![neg.nvim на Python](https://github.com/neg-serg/neg.nvim/releases/download/shots/python.png)
+
+### sh
+![neg.nvim на shell-скрипте](https://github.com/neg-serg/neg.nvim/releases/download/shots/sh.png)
+
+### Zsh
+![neg.nvim на конфиге zsh](https://github.com/neg-serg/neg.nvim/releases/download/shots/zsh.png)
+
+### C
+![neg.nvim на C-конфиге раскладки](https://github.com/neg-serg/neg.nvim/releases/download/shots/c.png)
+
+### Rust
+![neg.nvim на Rust](https://github.com/neg-serg/neg.nvim/releases/download/shots/rust.png)
+
+### UI — пикер snacks.nvim
+![neg.nvim под пикером snacks.nvim](https://github.com/neg-serg/neg.nvim/releases/download/shots/picker.png)
+
 ## Возможности
 
 - Модульные группы подсветки: базовые UI, синтаксис, диагностика, LSP, Tree‑sitter
@@ -687,10 +715,6 @@ require('neg').setup({
 - Статистика по модулям и дубликаты:
   - `NEG_VALIDATE_MODULE_STATS=1` — количество групп на модуль
   - `NEG_VALIDATE_DUP_SOURCES=1` — показать дубликаты источников
-
-## Примеры (скриншоты)
-
-См. раздел Demo shots в README.md (англ.).
 
 ## Рекомендованные сочетания
 

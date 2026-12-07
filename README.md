@@ -8,6 +8,34 @@ https://www.vim.org/scripts/script.php?script_id=3815
 Highlights are organized by modules (core, LSP/Tree‑sitter, plugins) with a
 clean setup API, plugin toggles, and a simple validator used in CI.
 
+## Demo shots
+
+Frames of the theme in a real Neovim 0.13 (nightly) with Tree‑sitter on, Iosevka,
+1920x1080. They are assets of the [`shots`](https://github.com/neg-serg/neg.nvim/releases/tag/shots)
+release, so a clone carries no screenshots, and they are rendered by
+`scripts/shots/render.sh` (headless Xvfb + kitty, nothing appears on the desktop).
+
+### Lua — the theme's own command layer
+![neg.nvim on its own Lua code](https://github.com/neg-serg/neg.nvim/releases/download/shots/lua.png)
+
+### Python
+![neg.nvim on Python](https://github.com/neg-serg/neg.nvim/releases/download/shots/python.png)
+
+### sh
+![neg.nvim on a shell script](https://github.com/neg-serg/neg.nvim/releases/download/shots/sh.png)
+
+### Zsh
+![neg.nvim on a zsh config](https://github.com/neg-serg/neg.nvim/releases/download/shots/zsh.png)
+
+### C
+![neg.nvim on a C keymap config](https://github.com/neg-serg/neg.nvim/releases/download/shots/c.png)
+
+### Rust
+![neg.nvim on Rust](https://github.com/neg-serg/neg.nvim/releases/download/shots/rust.png)
+
+### UI — snacks.nvim picker
+![neg.nvim behind the snacks.nvim file picker](https://github.com/neg-serg/neg.nvim/releases/download/shots/picker.png)
+
 ## Features
 
 - Modular highlight groups: core UI, syntax, diagnostics, LSP, Tree‑sitter
@@ -1003,24 +1031,6 @@ require('neg').setup({
   - `NEG_VALIDATE_MODULE_STATS=1` — per‑module group counts
   - `NEG_VALIDATE_DUP_SOURCES=1` — show duplicate group sources (module names)
 
-
-## Demo shots
-
-## Python
-![shot1](https://i.imgur.com/vge1c3X.png)
-![shot2](https://i.imgur.com/6mFaXPX.png)
-
-## sh
-![shot3](https://i.imgur.com/wvX0Q0o.png)
-
-## Zsh
-![shot4](https://i.imgur.com/ImCHl7I.png)
-
-## C
-![shot5](https://i.imgur.com/oF275OQ.png)
-
-## Rust
-![shot6](https://i.imgur.com/cacYu8g.png)
 - bufferline.nvim
   - Groups: `BufferLine*` (fill, background, selected/visible buffers, tabs, separators, modified/duplicate markers, indicators, close buttons)
 - lualine.nvim
